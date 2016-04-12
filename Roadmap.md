@@ -1,5 +1,3 @@
-# Roadmap
-
 ### Version 1.1
 * [Add Special Formatting to Select Input Fields](https://github.com/chrisheninger/rental-resume.com/issues/3)
 
